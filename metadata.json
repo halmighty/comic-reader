@@ -1,0 +1,8 @@
+{
+  "name": "Remix Thanh Âm Bến Đá",
+  "description": "Studio chuyển truyện ngắn thành giọng đọc kể chuyện giàu cảm xúc, nhấn nhá ngữ điệu theo từng hồi kịch tính.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
